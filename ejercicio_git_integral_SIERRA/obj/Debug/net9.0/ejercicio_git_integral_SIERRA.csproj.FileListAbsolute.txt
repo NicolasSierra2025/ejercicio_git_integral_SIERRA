@@ -1,0 +1,14 @@
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\bin\Debug\net9.0\ejercicio_git_integral_SIERRA.exe
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\bin\Debug\net9.0\ejercicio_git_integral_SIERRA.deps.json
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\bin\Debug\net9.0\ejercicio_git_integral_SIERRA.runtimeconfig.json
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\bin\Debug\net9.0\ejercicio_git_integral_SIERRA.dll
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\bin\Debug\net9.0\ejercicio_git_integral_SIERRA.pdb
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.AssemblyInfoInputs.cache
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.AssemblyInfo.cs
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.csproj.CoreCompileInputs.cache
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.dll
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\refint\ejercicio_git_integral_SIERRA.dll
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.pdb
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ejercicio_git_integral_SIERRA.genruntimeconfig.cache
+C:\Users\nicol\OneDrive\Desktop\IFTS11 2 CUATRI\DOO visual archivos\ejercicio_git_integral_SIERRA\ejercicio_git_integral_SIERRA\obj\Debug\net9.0\ref\ejercicio_git_integral_SIERRA.dll
